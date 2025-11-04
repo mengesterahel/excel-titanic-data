@@ -1,6 +1,6 @@
 Titanic Survival Data Analysis
+<img width="1407" height="589" alt="Screen Shot 2025-11-04 at 12 05 06 PM" src="https://github.com/user-attachments/assets/6035f375-f1b3-4405-a179-d8ff62407e98" />
 📊 Project Overview
-
 This project explores the famous Titanic dataset to analyze patterns in passenger survival. The goal was to identify which factors — such as gender, class, and age — had the strongest impact on survival rates.
 
 The dataset was analyzed using Python for data cleaning, visualization, and model building.
